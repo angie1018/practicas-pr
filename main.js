@@ -1,4 +1,4 @@
-// logica logica logica
-const a = "Hola!"
+
+const a = "Que tal"
 
 console.log(a);
