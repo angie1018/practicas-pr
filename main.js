@@ -1,1 +1,3 @@
-// logica logica logica
+const a = "Que tal"
+
+console.log(a);
