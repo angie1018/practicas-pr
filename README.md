@@ -1,3 +1,3 @@
 # Nombre de los colaboradores.
 
-- Angie Sofia
+- Angie Sofia Herrera Hoyos
